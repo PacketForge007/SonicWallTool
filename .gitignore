@@ -1,0 +1,24 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller & Inno Setup build outputs
+build/
+dist/
+*.spec
+build_scripts/Output/
+*.exe
+
+# Local scratch & user settings
+directory_architecture.txt
+window_settings.json
+
+# Virtual environments & IDEs
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
